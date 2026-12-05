@@ -10,14 +10,14 @@
 
 ### 🧑‍💻 About Me
 
-Software Engineer with **25+ years bridging business vision and deep engineering**. I act as a natural connector between both worlds: leading cross-functional AI adoption, establishing agentic governance and FinOps frameworks, and deploying software factories so hundreds of developers and business units multiply their real-world impact.
+AI Architect with **25+ years bridging business strategy, engineering, and emerging technologies**. Strong R&D profile, working closely with AI leadership at **NTT DATA Europe & Latam** to define enterprise AI architectures and next-generation agentic software factories.
 
-Currently **AI Architect** at **NTT DATA Europe & Latam** (Digital Architecture division), architecting agentic workflows and AI-driven operating models for teams of **800+ technology professionals** across energy, banking, insurance and telecom clients.
+Specializes in event-driven orchestration, multi-agent systems, deterministic workflows, human-in-the-loop governance, progressive autonomy, enterprise MCP ecosystems, and AI FinOps, with an emerging focus on **Physical AI** and autonomous systems.
 
-Previously at **Cencosud S.A.**, the AI-augmented SDLC I designed cut **LLM spend by 75%, load times by 50%, server requests by 70% and time-to-market by 35%** across 800+ developers.
+Previously at **Cencosud S.A.**, the AI-augmented SDLC I designed is used by **800+ developers** with measurable impact: **75% lower LLM spend** and **35% faster time-to-market**.
 
 - 💼 **Current Role**: AI Architect at **NTT DATA Europe & Latam** (Digital Architecture).
-- 🔨 **Current Focus**: Context Engineering, LLM Orchestration, AI Governance and FinOps.
+- 🔨 **Current Focus**: Agentic Software Factories, Physical AI, Enterprise MCP, AI FinOps, RFP technical evaluation.
 - 🚀 **Flagship Projects**: **acp-connector** (open-source bridge for AI coding agents), **Momentum** (organizational framework for AI-augmented micro-squads), and **Workflow AI** (agentic SDLC engine selected over Big Tech alternatives).
 - 🌍 **Open Source Author**: Creator of **Axioma** (spec-driven development for AI agents, RFC), **fastify-lm**, **job-seeker**, **react-tools**, and **mcp-vs-fnc**.
 - ✍️ **Writes on**: enterprise AI SDLC architectures, agent governance and context engineering.
@@ -47,9 +47,11 @@ Previously at **Cencosud S.A.**, the AI-augmented SDLC I designed cut **LLM spen
 ### 🛠 Technical Ecosystem
 
 #### **AI & Strategy**
+- Agentic Software Factory Architecture, Physical AI, Multi-Agent Systems
 - AI Strategy, AI Governance, AI-Powered SDLC Optimization
 - Context Engineering, LLM Orchestration, Agent-First Workflows
-- Model Context Protocol (MCP), FinOps, Agentic Workflows
+- LiteLLM, LangChain/LangGraph, CrewAI, Omnigent, Model Context Protocol (MCP)
+- AI FinOps, Agent Governance, Enterprise RFP Evaluation
 
 #### **Backend & Infrastructure**
 - Node.js, Fastify, RabbitMQ, CloudEvents
@@ -69,9 +71,13 @@ Previously at **Cencosud S.A.**, the AI-augmented SDLC I designed cut **LLM spen
 ### 💼 Professional Highlights
 
 **NTT DATA Europe & Latam** — AI Architect (Oct 2026 – Present)
-- Enterprise AI Technical Evaluation & Architecture (RFPs): agentic software factories on client infrastructure (LiteLLM, FinOps, agent governance, Omnigent, Databricks) for Energy, Oil & Gas, Banking and Insurance
-- Strategic Consulting & Profile Discovery: requirements intake for multinational Telecom clients, architecture role profiles in Cybersecurity and DevSecOps
-- Frontier Architecture Innovation & R&D: next-gen agentic software factory architectures and internal strategic initiatives
+- Enterprise AI Architecture & R&D: design and validate next-generation agentic software factory architectures (event-driven orchestration, deterministic workflows, autonomous AI agents)
+- Agentic Systems & Governance: HITL governance, phased autonomy, agent lifecycle, post-merge observability
+- Enterprise AI Strategy & Consulting: technical RFP evaluation and AI solutions for multinational clients across Energy, Oil & Gas, Banking, Insurance, Telecom
+- Physical AI & Autonomous Systems: solution architectures for robotics and autonomous systems initiatives
+- Enterprise MCP Architecture: MCP servers standardizing secure agent access to enterprise tools and data
+- AI FinOps & Optimization: cost governance and resource optimization in enterprise AI architectures
+- Stack: LiteLLM, LangChain/LangGraph, CrewAI, Omnigent, MCP, AWS, Azure, Google Cloud
 
 **Cencosud S.A.** — Software Engineer | AI Workflow Architect (Jun 2025 – Oct 2026)
 - Leading AI-augmented SDLC for 800+ developers and 120,000 employees
