@@ -19,7 +19,7 @@ Previously at **Cencosud S.A.**, the AI-augmented SDLC I designed is used by **8
 - 💼 **Current Role**: AI Architect at **NTT DATA Europe & Latam** (Digital Architecture).
 - 🔨 **Current Focus**: Agentic Software Factories, Physical AI, Enterprise MCP, AI FinOps, RFP technical evaluation.
 - 🚀 **Flagship Projects**: **acp-connector** (open-source bridge for AI coding agents), **Momentum** (organizational framework for AI-augmented micro-squads), and **Workflow AI** (agentic SDLC engine selected over Big Tech alternatives).
-- 🌍 **Open Source Author**: Creator of **Axioma** (spec-driven development for AI agents, RFC), **fastify-lm**, **job-seeker**, **react-tools**, and **mcp-vs-fnc**.
+- 🌍 **Open Source Author**: Creator of **Axioma** (spec-driven development for AI agents, RFC), **fastify-lm**, **job-seeker**, **react-tools**, **mcp-vs-fnc**, and **IA SIN HUMO** (podcast produced end-to-end by an AI agent).
 - ✍️ **Writes on**: enterprise AI SDLC architectures, agent governance and context engineering.
 
 ---
@@ -36,6 +36,7 @@ Previously at **Cencosud S.A.**, the AI-augmented SDLC I designed is used by **8
 | **fastify-lm** | Multi-provider LLM connectivity plugin for the Fastify ecosystem. | Node.js, LLMs | [NPM](https://www.npmjs.com/package/fastify-lm) |
 | **mcp-vs-fnc** | Comparative research on Model Context Protocol vs. Function Calling. | AI Protocols, Research | [Docs](https://galiprandi.github.io/mcp-vs-fnc/1) |
 | **@galiprandi/react-tools** | Lightweight React utilities and components for UI productivity. | React, TypeScript | [NPM](https://www.npmjs.com/package/@galiprandi/react-tools) |
+| **IA SIN HUMO** | Podcast produced end-to-end by an AI agent: news curation, script, TTS voice, Spotify publishing. MIT repo with ADRs and editorial pipeline. | AI Agents, TTS, Spotify | [GitHub](https://github.com/galiprandi/ia-sin-humo) |
 
 **Key Impact Metrics:**
 - 📉 **Cencosud AI SDLC**: 75% lower LLM spend, 50% faster load times, 70% fewer server requests, 35% faster TTM
